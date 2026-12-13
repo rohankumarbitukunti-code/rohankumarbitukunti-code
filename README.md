@@ -2,8 +2,8 @@
 
 Data & AI Engineer focused on Azure, Databricks, Terraform, and production AI systems.
 
+Welcome! I recently migrated my personal projects and portfolio from an older GitHub account to this profile, so many of these repositories were freshly uploaded here.
 - LinkedIn: [rohan-bitukunti-60687a165](https://www.linkedin.com/in/rohan-bitukunti-60687a165/)
-
 ## Core Stack
 
 - **Data & Cloud:** Azure (Data Factory, ADLS Gen2, Key Vault, Azure SQL), Databricks (PySpark, Delta Lake, Unity Catalog, Lakeflow / DLT, Photon, Liquid Clustering, DABs), Microsoft Fabric
